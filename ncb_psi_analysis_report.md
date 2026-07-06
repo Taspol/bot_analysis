@@ -20,11 +20,11 @@ python_env: ncb_analysis (conda, Python 3.13.13)
 > [!abstract] Summary
 > Three PSI shifts in NCB customer features are explained by a **single macroeconomic sequence** confirmed by Bank of Thailand data (2022–2026).
 >
-> | Feature | PSI Direction | Root Cause |
-> |---|:---:|---|
-> | # Consumer finance accounts per customer | **↑ INCREASE** | Bank rejection → non-bank migration & account stacking |
-> | # Bank accounts per customer | **↓ DECREASE** | Banks tightened standards + active portfolio contraction |
-> | Approval ratio (account / enquiry per user) | **↑ INCREASE** | Mix shift to higher-approval non-bank channels |
+> | Feature                                     | PSI Direction  | Root Cause                                               |
+> | ------------------------------------------- | :------------: | -------------------------------------------------------- |
+> | # Consumer finance accounts per customer    | **↑ INCREASE** | Bank rejection → non-bank migration & account stacking   |
+> | # Bank accounts per customer                | **↓ DECREASE** | Banks tightened standards + active portfolio contraction |
+> | Approval ratio (account / enquiry per user) | **↑ INCREASE** | Mix shift to higher-approval non-bank channels           |
 
 ---
 
@@ -36,18 +36,18 @@ python_env: ncb_analysis (conda, Python 3.13.13)
 
 **Key observations from BOT EC_MB_039_S2:**
 
-| Institution | Q1/2024 (M Baht) | Q2/2025 (M Baht) | Change |
-|---|--:|--:|--:|
-| Commercial Banks | 6,333,352 | 6,115,423 | **−3.4%** |
-| Specialized FIs (SFI) | 4,418,992 | 4,495,795 | +1.7% |
-| Consumer Finance (Non-bank) | 1,964,043 | 1,939,836 | −1.2% |
-| **Total Household Loans** | **16,370,724** | **16,308,809** | **−0.4%** |
-| Household Debt / GDP | 90.4% | 86.3% | −4.1 ppt |
+| Institution                 | Q1/2024 (M Baht) | Q2/2025 (M Baht) |    Change |
+| --------------------------- | ---------------: | ---------------: | --------: |
+| Commercial Banks            |        6,333,352 |        6,115,423 | **−3.4%** |
+| Specialized FIs (SFI)       |        4,418,992 |        4,495,795 |     +1.7% |
+| Consumer Finance (Non-bank) |        1,964,043 |        1,939,836 |     −1.2% |
+| **Total Household Loans**   |   **16,370,724** |   **16,308,809** | **−0.4%** |
+| Household Debt / GDP        |            90.4% |            86.3% |  −4.1 ppt |
 
 > [!info] Macro vs. Individual Customer Behaviour
 > Commercial banks shed **฿217,929 million** in household credit over 5 quarters — an active portfolio reduction, not just slower growth. The household debt-to-GDP ratio fell from **90.4% → 86.3%**, signalling system-wide deleveraging.
 >
-> However, per-customer NCB features show individuals are **not** deleveraging. They are changing *which lender* they hold accounts with — shifting from banks to non-bank consumer finance companies.
+> However, per-customer NCB features show individuals are **not** deleveraging. They are changing _which lender_ they hold accounts with — shifting from banks to non-bank consumer finance companies.
 
 ---
 
@@ -65,12 +65,12 @@ Diffusion Index (DI): **DI < 0 = tightening** · DI > 0 = easing · Scale: −10
 
 **Peak tightening by product (Q1/2024 – Q4/2024):**
 
-| Product | Peak Tightening Quarter | DI Value |
-|---|---|:---:|
-| Other Consumer Loans (Personal) | Q2/2024 | **−25.8** |
-| Auto Leasing | Q4/2023 | **−24.2** |
-| Credit Cards | Q4/2024 | **−16.7** |
-| Housing | Q1/2024 | **−11.6** |
+| Product                         | Peak Tightening Quarter | DI Value  |
+| ------------------------------- | ----------------------- | :-------: |
+| Other Consumer Loans (Personal) | Q2/2024                 | **−25.8** |
+| Auto Leasing                    | Q4/2023                 | **−24.2** |
+| Credit Cards                    | Q4/2024                 | **−16.7** |
+| Housing                         | Q1/2024                 | **−11.6** |
 
 > [!warning] Broad-Based Risk-Off (Q2/2024)
 > Banks entered a sustained tightening cycle beginning Q3/2022 (auto leasing first) that spread to all products by Q1/2024. By **Q2/2024**, every loan type registered a negative DI simultaneously — a full broad-based risk-off stance not seen since the 2009 crisis.
@@ -83,15 +83,15 @@ Diffusion Index (DI): **DI < 0 = tightening** · DI > 0 = easing · Scale: −10
 
 **Credit card and auto leasing approval rates collapsed:**
 
-| Product | Baseline Q1/2022 | Worst Period | Recovery Q1/2026 |
-|---|:---:|:---:|:---:|
-| Housing | +31.7 | +21.7 (Q1/2023) | **+37.0** |
-| Credit Cards | +5.2 | **−13.7** (Q3/2024) | +0.9 |
-| Auto Leasing | −10.4 | **−38.8** (Q2/2024) | +7.7 |
-| Other Consumer | −16.0 | **−17.4** (Q4/2024) | −3.7 |
+| Product        | Baseline Q1/2022 |    Worst Period     | Recovery Q1/2026 |
+| -------------- | :--------------: | :-----------------: | :--------------: |
+| Housing        |      +31.7       |   +21.7 (Q1/2023)   |    **+37.0**     |
+| Credit Cards   |       +5.2       | **−13.7** (Q3/2024) |       +0.9       |
+| Auto Leasing   |      −10.4       | **−38.8** (Q2/2024) |       +7.7       |
+| Other Consumer |      −16.0       | **−17.4** (Q4/2024) |       −3.7       |
 
 > [!note] Auto Leasing: Clearest Signal
-> A DI of **−38.8** means far more lenders reported a *decrease* in approval rates than an increase. For every lender approving more auto loans, roughly two were approving fewer. This directly reduces auto-financing accounts appearing in NCB data.
+> A DI of **−38.8** means far more lenders reported a _decrease_ in approval rates than an increase. For every lender approving more auto loans, roughly two were approving fewer. This directly reduces auto-financing accounts appearing in NCB data.
 
 > [!tip] Housing is the Exception
 > Housing loan approval DI stayed positive throughout. Banks continued approving mortgages — consistent with GHB government stimulus and the stronger collateral protection of mortgage-backed assets.
@@ -144,18 +144,18 @@ The bank tightening was not arbitrary — it was a measured response to a docume
 
 **Loan quality DI (< 0 = quality worsening) during the crisis phase:**
 
-| Product | Q1/2022 | Q4/2023 | Q1/2024 | Q2/2024 | Q3/2024 |
-|---|:---:|:---:|:---:|:---:|:---:|
-| Housing | 0 | −13.5 | **−21.1** | **−21.2** | −13.1 |
-| Credit Cards | +6.3 | −1.9 | −2.9 | **−21.6** | **−19.4** |
-| Auto Leasing | +8.3 | −8.3 | −3.2 | +13.3 | +14.3 |
-| Other Consumer | −3.7 | −6.6 | **−16.6** | **−19.5** | **−18.5** |
+| Product        | Q1/2022 | Q4/2023 |  Q1/2024  |  Q2/2024  |  Q3/2024  |
+| -------------- | :-----: | :-----: | :-------: | :-------: | :-------: |
+| Housing        |    0    |  −13.5  | **−21.1** | **−21.2** |   −13.1   |
+| Credit Cards   |  +6.3   |  −1.9   |   −2.9    | **−21.6** | **−19.4** |
+| Auto Leasing   |  +8.3   |  −8.3   |   −3.2    |   +13.3   |   +14.3   |
+| Other Consumer |  −3.7   |  −6.6   | **−16.6** | **−19.5** | **−18.5** |
 
 > [!warning] Simultaneous Quality Crash (Q2/2024)
 > Credit cards and other consumer loans both exceeded DI **−19** in Q2/2024 simultaneously. This aligns with household debt stress from 2023 inflation and income stagnation. Banks responded by tightening standards and slashing approval rates — making Q2/2024 and Q3/2024 the peak tightening quarters in Figures 2 and 3.
 
 > [!note] Auto Leasing Anomaly
-> Auto leasing quality *improved* (positive DI) in Q2–Q3/2024 while approvals were still collapsing — suggesting banks tightened auto loans as a **precautionary** policy rather than reactive quality management, possibly driven by macro fear of a broader consumer default wave.
+> Auto leasing quality _improved_ (positive DI) in Q2–Q3/2024 while approvals were still collapsing — suggesting banks tightened auto loans as a **precautionary** policy rather than reactive quality management, possibly driven by macro fear of a broader consumer default wave.
 
 ---
 
@@ -172,21 +172,21 @@ Three mechanisms drive the increase:
 
 #### Mechanism 1 — Portfolio Mix Shift to High-Approval Non-Bank Channels
 
-| Application Route | NCB Enquiry | Account Created | Ratio Contribution |
-|---|:---:|:---:|:---:|
-| Commercial Bank (tight standards) | 1 | 0 (rejected) | **0.0** |
-| Consumer Finance Company (loose standards) | 1 | 1 (approved) | **1.0** |
+| Application Route                          | NCB Enquiry | Account Created | Ratio Contribution |
+| ------------------------------------------ | :---------: | :-------------: | :----------------: |
+| Commercial Bank (tight standards)          |      1      |  0 (rejected)   |      **0.0**       |
+| Consumer Finance Company (loose standards) |      1      |  1 (approved)   |      **1.0**       |
 
 As market share shifts to non-banks, the aggregate account/enquiry ratio rises mechanically.
 
 **Average approval / willingness DI — Q1/2025 to Q1/2026:**
 
-| Channel / Product | Avg. DI |
-|---|:---:|
-| Housing (bank, still positive) | **+36.9** |
+| Channel / Product                         |  Avg. DI  |
+| ----------------------------------------- | :-------: |
+| Housing (bank, still positive)            | **+36.9** |
 | Auto Leasing Approval (non-bank recovery) | **+11.6** |
-| Other Consumer Willingness (non-bank) | **+7.1** |
-| Credit Card Approval (banks — negative) | **−4.4** |
+| Other Consumer Willingness (non-bank)     | **+7.1**  |
+| Credit Card Approval (banks — negative)   | **−4.4**  |
 
 #### Mechanism 2 — Auto Leasing Recovery Added Net Accounts
 
@@ -251,53 +251,53 @@ flowchart TD
 ### Credit Standards (Section 10) — DI < 0 means tightening
 
 | Quarter | Housing | Credit Card | Auto Leasing | Other Consumer |
-|---|:---:|:---:|:---:|:---:|
-| Q1/2022 | −1.0 | +2.3 | 0 | −13.0 |
-| Q1/2023 | −3.4 | +5.6 | −13.1 | −13.6 |
-| Q2/2024 | −6.9 | −4.3 | **−23.9** | **−25.8** |
-| Q3/2024 | −9.1 | −7.9 | −2.0 | **−22.2** |
-| Q4/2024 | −8.1 | **−16.7** | −5.0 | **−18.3** |
-| Q2/2025 | −1.6 | −5.6 | −5.0 | **−15.5** |
-| Q1/2026 | 0 | +5.2 | 0 | +3.3 |
+| ------- | :-----: | :---------: | :----------: | :------------: |
+| Q1/2022 |  −1.0   |    +2.3     |      0       |     −13.0      |
+| Q1/2023 |  −3.4   |    +5.6     |    −13.1     |     −13.6      |
+| Q2/2024 |  −6.9   |    −4.3     |  **−23.9**   |   **−25.8**    |
+| Q3/2024 |  −9.1   |    −7.9     |     −2.0     |   **−22.2**    |
+| Q4/2024 |  −8.1   |  **−16.7**  |     −5.0     |   **−18.3**    |
+| Q2/2025 |  −1.6   |    −5.6     |     −5.0     |   **−15.5**    |
+| Q1/2026 |    0    |    +5.2     |      0       |      +3.3      |
 
 ### Approval Ratio (Section 9) — DI < 0 means more rejections
 
 | Quarter | Housing | Credit Card | Auto Leasing | Other Consumer |
-|---|:---:|:---:|:---:|:---:|
-| Q1/2022 | +31.7 | +5.2 | −10.4 | −16.0 |
-| Q1/2023 | +21.7 | +9.2 | **−24.7** | −6.1 |
-| Q1/2024 | +23.4 | +8.9 | **−37.5** | −16.6 |
-| Q2/2024 | +25.0 | +2.5 | **−38.8** | −9.3 |
-| Q3/2024 | +24.6 | **−13.7** | **−34.1** | +11.1 |
-| Q4/2024 | +25.4 | −2.6 | +7.9 | **−17.4** |
-| Q1/2025 | +21.8 | +10.5 | +10.0 | −14.9 |
-| Q1/2026 | +37.0 | +0.9 | +7.7 | −3.7 |
+| ------- | :-----: | :---------: | :----------: | :------------: |
+| Q1/2022 |  +31.7  |    +5.2     |    −10.4     |     −16.0      |
+| Q1/2023 |  +21.7  |    +9.2     |  **−24.7**   |      −6.1      |
+| Q1/2024 |  +23.4  |    +8.9     |  **−37.5**   |     −16.6      |
+| Q2/2024 |  +25.0  |    +2.5     |  **−38.8**   |      −9.3      |
+| Q3/2024 |  +24.6  |  **−13.7**  |  **−34.1**   |     +11.1      |
+| Q4/2024 |  +25.4  |    −2.6     |     +7.9     |   **−17.4**    |
+| Q1/2025 |  +21.8  |    +10.5    |    +10.0     |     −14.9      |
+| Q1/2026 |  +37.0  |    +0.9     |     +7.7     |      −3.7      |
 
 ### Demand for Loans (Section 16) — DI > 0 means demand increasing
 
 | Quarter | Housing | Credit Card | Auto Leasing | Other Consumer |
-|---|:---:|:---:|:---:|:---:|
-| Q1/2022 | −5.3 | +17.6 | −1.3 | −4.8 |
-| Q2/2022 | +11.4 | +16.1 | +6.4 | **+40.2** |
-| Q4/2022 | +7.0 | +7.9 | +38.3 | **+31.5** |
-| Q4/2023 | −7.1 | +11.8 | +8.8 | **+29.4** |
-| Q1/2024 | −10.7 | +1.8 | **−37.8** | +14.2 |
-| Q2/2024 | −7.8 | **+19.4** | **−38.0** | +4.5 |
-| Q2/2025 | +4.9 | +8.4 | −13.8 | **+21.6** |
-| Q1/2026 | +1.9 | −0.7 | +21.9 | +14.3 |
+| ------- | :-----: | :---------: | :----------: | :------------: |
+| Q1/2022 |  −5.3   |    +17.6    |     −1.3     |      −4.8      |
+| Q2/2022 |  +11.4  |    +16.1    |     +6.4     |   **+40.2**    |
+| Q4/2022 |  +7.0   |    +7.9     |    +38.3     |   **+31.5**    |
+| Q4/2023 |  −7.1   |    +11.8    |     +8.8     |   **+29.4**    |
+| Q1/2024 |  −10.7  |    +1.8     |  **−37.8**   |     +14.2      |
+| Q2/2024 |  −7.8   |  **+19.4**  |  **−38.0**   |      +4.5      |
+| Q2/2025 |  +4.9   |    +8.4     |    −13.8     |   **+21.6**    |
+| Q1/2026 |  +1.9   |    −0.7     |    +21.9     |     +14.3      |
 
 ### Loan Quality (Section 18) — DI < 0 means quality worsening
 
-| Quarter | Housing | Credit Card | Auto Leasing | Other Consumer |
-|---|:---:|:---:|:---:|:---:|
-| Q1/2022 | 0 | +6.3 | +8.3 | −3.7 |
-| Q2/2023 | −10.8 | −3.7 | **−23.3** | −6.6 |
-| Q4/2023 | −13.5 | −1.9 | −8.3 | −6.6 |
-| Q1/2024 | **−21.1** | −2.9 | −3.2 | **−16.6** |
-| Q2/2024 | **−21.2** | **−21.6** | +13.3 | **−19.5** |
-| Q3/2024 | −13.1 | **−19.4** | +14.3 | **−18.5** |
-| Q2/2025 | −2.3 | **−11.3** | +17.3 | **−15.5** |
-| Q1/2026 | 0 | −1.9 | +10.5 | −0.3 |
+| Quarter |  Housing  | Credit Card | Auto Leasing | Other Consumer |
+| ------- | :-------: | :---------: | :----------: | :------------: |
+| Q1/2022 |     0     |    +6.3     |     +8.3     |      −3.7      |
+| Q2/2023 |   −10.8   |    −3.7     |  **−23.3**   |      −6.6      |
+| Q4/2023 |   −13.5   |    −1.9     |     −8.3     |      −6.6      |
+| Q1/2024 | **−21.1** |    −2.9     |     −3.2     |   **−16.6**    |
+| Q2/2024 | **−21.2** |  **−21.6**  |    +13.3     |   **−19.5**    |
+| Q3/2024 |   −13.1   |  **−19.4**  |    +14.3     |   **−18.5**    |
+| Q2/2025 |   −2.3    |  **−11.3**  |    +17.3     |   **−15.5**    |
+| Q1/2026 |     0     |    −1.9     |    +10.5     |      −0.3      |
 
 ---
 
@@ -307,7 +307,7 @@ flowchart TD
 
 1. **Download NPL data** from BOT Financial Institutions Statistics (`DMD-FIDataT@bot.or.th`) and overlay against your NCB default-flag PSI — verify the Q2/2024 quality crash timestamp matches.
 
-2. **Cross-reference NCB enquiry timestamps** — if enquiry counts per customer *fell* while account counts rose or stayed flat, it confirms the strategic application shift (Mechanism 3 in [[Section 5]]).
+2. **Cross-reference NCB enquiry timestamps** — if enquiry counts per customer _fell_ while account counts rose or stayed flat, it confirms the strategic application shift (Mechanism 3 in [[Section 5]]).
 
 3. **Check SFI growth separately** — SFI loans grew ฿4.42T → ฿4.50T (+1.7%) while bank loans fell. Government banks (GHB, BAAC, GSB) absorbed displaced demand and may appear as a distinct category in your NCB account-type features.
 
@@ -326,14 +326,14 @@ conda run -n ncb_analysis pip install matplotlib numpy openpyxl pandas seaborn
 conda run -n ncb_analysis python ncb_analysis.py
 ```
 
-| Package | Version |
-|---|---|
-| Python | 3.13.13 |
-| matplotlib | 3.11.0 |
-| numpy | 2.4.6 |
-| pandas | 3.0.3 |
-| openpyxl | 3.1.5 |
-| seaborn | 0.13.2 |
+| Package    | Version |
+| ---------- | ------- |
+| Python     | 3.13.13 |
+| matplotlib | 3.11.0  |
+| numpy      | 2.4.6   |
+| pandas     | 3.0.3   |
+| openpyxl   | 3.1.5   |
+| seaborn    | 0.13.2  |
 
 **Data:** `LoanSurveyData-2026-Q1.xlsx` — BOT Senior Loan Officer Survey (411 KB, downloaded June 2026)  
 **Script:** `ncb_analysis.py` — generates all 7 charts into `charts/`
